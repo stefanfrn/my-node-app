@@ -25,7 +25,7 @@ const log = (msg, extra = {}) =>
 
 app.get("/", (req, res) => {
   res.send(`
-    <h1>${greeting()}</h1>
+    <h1>${greeting()} – v2</h1>
         <p>Deployt von FRANZ über GitHub Actions</p>
     <p>Site: <b>${site}</b> · Instance: <b>${instance}</b> · Node ${process.version}</p>
     <ul>
