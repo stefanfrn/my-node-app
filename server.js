@@ -26,6 +26,7 @@ const log = (msg, extra = {}) =>
 app.get("/", (req, res) => {
   res.send(`
     <h1>${greeting()}</h1>
+        <p>Deployt von FRANZ über GitHub Actions</p>
     <p>Site: <b>${site}</b> · Instance: <b>${instance}</b> · Node ${process.version}</p>
     <ul>
       <li><a href="/config">/config</a> – App Settings</li>
